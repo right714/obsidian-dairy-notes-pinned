@@ -1,0 +1,22 @@
+{
+  "name": "obsidian-dairy-notes-pinned",
+  "author": "@nichi714",
+  "type": "module",
+  "scripts": {
+    "tsc": "tsc --noEmit",
+    "biome": "biome check --write --unsafe ./src",
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -p tsconfig.json --noEmit && node esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.6",
+    "builtin-modules": "^5.3.0",
+    "esbuild": "^0.28.1",
+    "obsidian": "^1.13.1"
+  },
+  "dependencies": {
+    "monkey-around": "^3.0.0",
+    "obsidian-daily-notes-interface": "^0.9.5",
+    "typescript": "^7.0.2"
+  }
+}

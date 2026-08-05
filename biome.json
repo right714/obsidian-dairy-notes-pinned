@@ -1,0 +1,125 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.5.6/schema.json",
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on",
+        "useSortedKeys": "off",
+        "useSortedProperties": "off"
+      }
+    }
+  },
+  "vcs": {
+    "clientKind": "git",
+    "enabled": true,
+    "useIgnoreFile": true,
+    "defaultBranch": "main"
+  },
+  "files": {
+    "includes": [
+      "**/*.ts",
+      "**/*.tsx",
+      "**/*.css",
+      "**/*.json",
+      "public/**",
+      "postcss.config.mjs",
+      ".github/**",
+      ".vscode/**",
+      "!package.json",
+      "!package-lock.json",
+      "!**/*.svg"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "useEditorconfig": true,
+    "indentStyle": "space",
+    "indentWidth": 2
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "a11y": {
+        "noNoninteractiveElementInteractions": "warn"
+      },
+      "complexity": {
+        "noForEach": "info",
+        "noUselessStringConcat": "error",
+        "noVoid": "error"
+      },
+      "correctness": {
+        "noUnusedFunctionParameters": {
+          "fix": "none",
+          "level": "warn",
+          "options": {}
+        },
+        "noUnusedImports": "warn",
+        "noUnusedVariables": {
+          "fix": "none",
+          "level": "error",
+          "options": {}
+        },
+        "useUniqueElementIds": "off"
+      },
+      "nursery": {
+        "useSortedClasses": "error"
+      },
+      "performance": {
+        "noImgElement": "off"
+      },
+      "security": {},
+      "style": {
+        "noEnum": "error",
+        "useConsistentTypeDefinitions": {
+          "level": "error",
+          "options": {
+            "style": "type"
+          }
+        },
+        "noInferrableTypes": "error",
+        "noNegationElse": "error",
+        "noParameterAssign": "error",
+        "noUnusedTemplateLiteral": "error",
+        "noUselessElse": "error",
+        "useAsConstAssertion": "error",
+        "useBlockStatements": "error",
+        "useConsistentArrayType": "error",
+        "useConsistentArrowReturn": {
+          "level": "error",
+          "options": {
+            "style": "always"
+          }
+        },
+        "useDefaultParameterLast": "error",
+        "useNamingConvention": "off",
+        "useNumberNamespace": "error",
+        "useReactFunctionComponents": "error",
+        "useSelfClosingElements": "error",
+        "useSingleVarDeclarator": "error"
+      },
+      "suspicious": {
+        "noArrayIndexKey": "off",
+        "noConsole": {
+          "fix": "none",
+          "level": "info",
+          "options": {}
+        },
+        "noIrregularWhitespace": "error",
+        "useNumberToFixedDigitsArgument": "error",
+        "noEmptyBlockStatements": "error",
+        "noDuplicateCustomProperties": "error",
+        "noDuplicateProperties": "error"
+      }
+    },
+    "domains": {
+      "react": "recommended",
+      "next": "recommended"
+    }
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  }
+}

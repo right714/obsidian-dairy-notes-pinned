@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-dairy-notes-pinned",
+  "name": "Daily Note Pinned Tab",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "デイリーノートを常に単一の専用タブで開き、ピン留めと同様の挙動にする",
+  "author": "@nichi714",
+  "isDesktopOnly": false
+}
